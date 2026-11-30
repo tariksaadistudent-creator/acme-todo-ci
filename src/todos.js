@@ -8,7 +8,7 @@ function createStore() {
       return [...todos];
     },
     add({ title }) {
-      const todo = { id: randomUUID(), title, status: 'TODO' };
+      const todo = { id: randomUUID(), title, status: 'PENDING' };
       todos.push(todo);
       return todo;
     },
